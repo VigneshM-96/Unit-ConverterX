@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F8F9FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Unit ConverterX"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#1E3D59"
+            android:gravity="center"
+            android:paddingBottom="10dp" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:id="@+id/tvSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your All-in-One Conversion Tool"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:textColor="#555"
+            android:gravity="center"
+            android:paddingBottom="20dp" />
+
+        <!-- Section: Purpose -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Purpose of the App"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B3D91"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Unit ConverterX is designed to make your everyday calculations easier. Whether you are a student, engineer, traveler, or anyone in need of quick and accurate conversions, this app provides a wide variety of unit conversions in one convenient place."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#333"
+            android:paddingBottom="16dp" />
+
+        <!-- Section: Features -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Key Features"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B3D91"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Length conversion (meters, kilometers, miles, feet, etc.)\n• Weight conversion (grams, kilograms, pounds, ounces, etc.)\n• Temperature conversion (Celsius, Fahrenheit, Kelvin)\n• Currency conversion with live exchange rates\n• Area, volume, speed, and time conversions\n• Simple, fast, and offline mode for most conversions"
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#333"
+            android:paddingBottom="16dp" />
+
+        <!-- Section: How to Use -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="How to Use"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#0B3D91"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Select the unit category you need (e.g., Length, Weight, Currency).\n2. Enter the value in the input field.\n3. Choose the 'From' and 'To' units.\n4. The app will instantly display the converted result.\n5. Use the 'Swap' button to quickly reverse units.\n6. For currency, ensure you are connected to the internet for the latest exchange rates."
+            android:textSize="16sp"
+            android:lineSpacingExtra="4dp"
+            android:textColor="#333"
+            android:paddingBottom="20dp" />
+
+        <!-- Closing Note -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Unit ConverterX - Conversions made simple, fast, and accurate."
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:gravity="center"
+            android:textColor="#1E3D59"
+            android:paddingTop="10dp"
+            android:paddingBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
